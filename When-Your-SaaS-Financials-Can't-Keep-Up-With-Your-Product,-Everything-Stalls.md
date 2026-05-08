@@ -2,7 +2,7 @@
 
 There's a specific moment most SaaS founders remember — the one where they realized their financial infrastructure had quietly fallen behind everything else they'd built. The product was working. Users were converting. Revenue was climbing. And then an investor asked a question they couldn't answer cleanly, or a due diligence process exposed a revenue recognition policy that didn't hold up, or a churn signal that had been hiding in the data for six months finally surfaced as a number too large to explain away. The product hadn't failed. The financials had.
 
-This is the pattern that specialized financial leadership exists to break. Not a generalist accountant managing the books between three other client industries — but [SaaS CFO services](https://k38consulting.com) who have spent their career inside the subscription economy, where deferred revenue, ARR cohort analysis, and unit economics aren't supporting metrics. They're the primary language of the business.
+This is the pattern that specialized financial leadership exists to break. Not a generalist accountant managing the books between three other client industries — but [SaaS CFO services](https://k38consulting.com/saas-cfo-services/) who have spent their career inside the subscription economy, where deferred revenue, ARR cohort analysis, and unit economics aren't supporting metrics. They're the primary language of the business.
 
   
 
